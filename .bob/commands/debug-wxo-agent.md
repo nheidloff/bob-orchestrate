@@ -1,0 +1,1 @@
+Use the skill "debug-wxo-agent" to debug a watsonx Orchestrate agent.

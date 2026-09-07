@@ -1,0 +1,74 @@
+{
+    "mcpServers": {
+        "watsonx-orchestrate-adk-docs": {
+            "command": "uvx",
+            "args": [
+                "mcp-proxy",
+                "--transport",
+                "streamablehttp",
+                "https://developer.watson-orchestrate.ibm.com/mcp"
+            ],
+            "alwaysAllow": [
+                "query_docs_filesystem_ibm_watsonx_orchestrate_adk",
+                "search_ibm_watsonx_orchestrate_adk"
+            ]
+        },
+        "watsonx-orchestrate-adk": {
+            "command": "uvx",
+            "args": [
+                "ibm-watsonx-orchestrate-mcp-server"
+            ],
+            "env": {
+                "WXO_MCP_WORKING_DIRECTORY": "/Users/Shared/orchestrate",
+                "WXO_MCP_DEBUG": ""
+            },
+            "timeout": 300,
+            "alwaysAllow": [
+                "get_tool_template",
+                "list_tools",
+                "import_tool",
+                "import_agent",
+                "create_or_update_agent",
+                "list_models",
+                "export_agent",
+                "export_tool",
+                "create_tool",
+                "list_toolkits",
+                "import_toolkit",
+                "add_toolkit",
+                "export_toolkit",
+                "list_knowledge_bases",
+                "import_knowledge_bases",
+                "check_knowledge_base_status",
+                "list_connections",
+                "create_connection",
+                "import_connection",
+                "configure_connection",
+                "set_credentials_connection",
+                "set_identity_provider",
+                "list_voice_configs",
+                "import_voice_config",
+                "import_model",
+                "create_or_update_model",
+                "import_model_policy",
+                "create_or_update_model_policy",
+                "list_channel_types",
+                "list_channels",
+                "create_or_update_channel",
+                "import_channel",
+                "export_channel",
+                "get_channel",
+                "generate_webchat_embed",
+                "list_phone_channel_types",
+                "list_phone_configs",
+                "chat_with_agent",
+                "fetch_all_skills",
+                "list_available_skills",
+                "fetch_skill",
+                "check_version",
+                "list_agents",
+                "remove_tool"
+            ]
+        }
+    }
+}
